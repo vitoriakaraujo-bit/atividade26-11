@@ -1,0 +1,30 @@
+body {
+    background: #ec8df0;
+    font-family: Arial;
+}
+
+.container {
+    background: rgb(255, 60, 190);
+    width: 350px;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #aaa;
+}
+
+h1 {
+    text-align: center;
+    color: #000407;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    background: #dbe6ec;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 8px;
+}
